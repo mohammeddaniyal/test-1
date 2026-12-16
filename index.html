@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="A tiny surprise, made with love.">
+  <title>A Little Surprise 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <div class="top-note"><span>✦</span> A LITTLE SOMETHING FOR YOU <span>✦</span></div>
+
+    <!-- Scene 1: envelope -->
+    <section class="scene active" id="envelopeScene" aria-labelledby="envelopeTitle">
+      <div class="envelope-scene">
+        <p class="eyebrow">pssst... you have a message</p>
+        <h1 id="envelopeTitle">Someone has a<br><em>little surprise</em> for you.</h1>
+        <p class="subtext">It's tiny, it's sweet, and it's just for you.</p>
+        <button class="envelope-button" id="openEnvelope" type="button" aria-label="Open your surprise">
+          <span class="envelope-glow"></span>
+          <span class="envelope" aria-hidden="true">
+            <span class="envelope-back"></span>
+            <span class="letter"><span>♡</span></span>
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+            <span class="wax-seal">♥</span>
+          </span>
+          <span class="tap-hint">tap to open <span>♡</span></span>
+        </button>
+        <p class="tiny-note">made with a little bit of courage & lots of love</p>
+      </div>
+    </section>
+
+    <!-- Scene 2: introduction and question -->
+    <section class="scene" id="proposalScene" aria-labelledby="proposalTitle">
+      <div class="proposal-card">
+        <div class="sticker sticker-left" aria-hidden="true">✿</div>
+        <div class="sticker sticker-right" aria-hidden="true">♡</div>
+        <div class="bear" aria-hidden="true">
+          <div class="bear-ear ear-left"></div><div class="bear-ear ear-right"></div>
+          <div class="bear-face">
+            <span class="bear-eye eye-left"></span><span class="bear-eye eye-right"></span>
+            <span class="bear-blush blush-left"></span><span class="bear-blush blush-right"></span>
+            <span class="bear-muzzle"></span><span class="bear-nose"></span><span class="bear-mouth"></span>
+          </div>
+          <div class="bear-heart">♥</div>
+        </div>
+        <p class="eyebrow">dear <span id="recipientName">cutie</span> ♡</p>
+        <h2 id="proposalTitle">I have a tiny<br><em>question for you...</em></h2>
+        <p class="question">Will you be my Valentine?</p>
+        <p class="hint" id="hintText">Choose wisely... my heart is involved 🥺</p>
+
+        <div class="button-stage" id="buttonStage">
+          <button class="choice-button yes-button" id="yesButton" type="button">YES! 💗</button>
+          <button class="choice-button no-button" id="noButton" type="button">NO 🙈</button>
+        </div>
+        <p class="footer-note">whatever your answer, you deserve all the love ♡</p>
+      </div>
+    </section>
+
+    <!-- Scene 3: yes celebration -->
+    <section class="scene" id="yesScene" aria-live="polite">
+      <div class="celebration-card">
+        <div class="celebration-burst" aria-hidden="true">✦ ✧ ˚｡⋆</div>
+        <div class="hug-bears" aria-hidden="true">🧸💗🧸</div>
+        <p class="eyebrow">the best answer ever</p>
+        <h2>YAAAAAY!!<br><em>You said yes!</em></h2>
+        <p class="celebration-copy">Okay, this is officially my favourite moment. You just made my heart do a little happy dance. 💞</p>
+        <div class="love-note">
+          <span class="note-heart">♡</span>
+          <p>Here's to more smiles, silly moments, and memories worth keeping.</p>
+          <span class="note-sign">with lots of love ✧</span>
+        </div>
+        <button class="restart-button" id="replayButton" type="button">watch it again ↻</button>
+      </div>
+    </section>
+
+    <!-- Scene 4: genuine decline -->
+    <section class="scene" id="noScene" aria-live="polite">
+      <div class="decline-card">
+        <div class="decline-emoji" aria-hidden="true">💗</div>
+        <p class="eyebrow">thank you for being honest</p>
+        <h2>No worries.<br><em>Sending you kindness.</em></h2>
+        <p class="celebration-copy">Your answer matters, and there's no pressure. I hope your day is lovely. ♡</p>
+        <button class="restart-button" id="declineReplayButton" type="button">go back ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="bottom-decoration" aria-hidden="true">♡ &nbsp; made with love &nbsp; ♡</div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
